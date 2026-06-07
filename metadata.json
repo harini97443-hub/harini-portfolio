@@ -1,0 +1,6 @@
+{
+  "name": "Harini Kayala Portfolio",
+  "description": "Full-stack personal portfolio website for Harini Kayala, an Artificial Intelligence student. Features a project search, interactive skills list, visual resume download, contact database, and admin project dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

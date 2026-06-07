@@ -1,0 +1,119 @@
+{
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "FUTURE_AI_01",
+      "description": "An exploratory AI research model focusing on forward-looking predictions, advanced pattern fitting, and multi-variable target metrics adjustments using deep neural layers.",
+      "technologies": [
+        "Python",
+        "TensorFlow",
+        "Scikit-Learn",
+        "Artificial Intelligence"
+      ],
+      "githubUrl": "https://github.com/harini97443-hub",
+      "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=600&q=80",
+      "viewUrl": "https://github.com/harini97443-hub",
+      "category": "Artificial Intelligence"
+    },
+    {
+      "id": "proj-2",
+      "title": "FUTURE_AI_02",
+      "description": "Natural Language Processing (NLP) pipeline designed to cluster real-time user questions, gauge overall sentiment scores, and auto-generate text responses.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "NLP",
+        "Problem Solving"
+      ],
+      "githubUrl": "https://github.com/harini97443-hub",
+      "imageUrl": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=600&q=80",
+      "viewUrl": "https://github.com/harini97443-hub",
+      "category": "Artificial Intelligence"
+    },
+    {
+      "id": "proj-3",
+      "title": "FUTURE_AI_03",
+      "description": "Computer Vision and Object Detection framework using convolutional architectures to segment frame segments instantly and classify objects with confidence margins.",
+      "technologies": [
+        "Python",
+        "OpenCV",
+        "AI",
+        "Artificial Intelligence"
+      ],
+      "githubUrl": "https://github.com/harini97443-hub",
+      "imageUrl": "https://images.unsplash.com/photo-1507146426996-ef05306b995a?auto=format&fit=crop&w=600&q=80",
+      "viewUrl": "https://github.com/harini97443-hub",
+      "category": "Artificial Intelligence"
+    },
+    {
+      "id": "proj-4",
+      "title": "Smart Education",
+      "description": "Adaptive study portal presenting dynamic student level testing, adaptive progress indicators, quiz engines, and personalized recommendations for targeted subjects.",
+      "technologies": [
+        "React",
+        "Node.js",
+        "Express",
+        "HTML",
+        "CSS"
+      ],
+      "githubUrl": "https://github.com/harini97443-hub",
+      "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80",
+      "viewUrl": "https://github.com/harini97443-hub",
+      "category": "Artificial Intelligence"
+    },
+    {
+      "id": "proj-5",
+      "title": "Quiz Game",
+      "description": "A fast, engaging trivia game containing countdown transitions, scoreboard registers, soundless feedback, and category multipliers.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Responsive Design"
+      ],
+      "githubUrl": "https://github.com/harini97443-hub",
+      "imageUrl": "https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?auto=format&fit=crop&w=600&q=80",
+      "viewUrl": "https://github.com/harini97443-hub",
+      "category": "Web Development"
+    },
+    {
+      "id": "proj-6",
+      "title": "Quiz Application",
+      "description": "A secure, robust platform allowing teachers to compose customized quiz cards and view metrics, while students track accomplishments.",
+      "technologies": [
+        "React.js",
+        "Express.js",
+        "Node.js",
+        "CSS"
+      ],
+      "githubUrl": "https://github.com/harini97443-hub",
+      "imageUrl": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=80",
+      "viewUrl": "https://github.com/harini97443-hub",
+      "category": "Web Development"
+    },
+    {
+      "id": "proj-7",
+      "title": "Diabetes Prediction App",
+      "description": "Healthcare analytics interface feeding medical markers like glucose concentration levels into a gradient-boosted Artificial Intelligence classifier model.",
+      "technologies": [
+        "Python",
+        "Streamlit",
+        "Scikit-Learn",
+        "Data Science"
+      ],
+      "githubUrl": "https://github.com/harini97443-hub",
+      "imageUrl": "https://images.unsplash.com/photo-1530026405186-ed1ea0ac7a63?auto=format&fit=crop&w=600&q=80",
+      "viewUrl": "https://github.com/harini97443-hub",
+      "category": "Artificial Intelligence"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "msg-1",
+      "name": "Hrithik Sharma",
+      "email": "hrithik@example.com",
+      "message": "Hi Harini, I saw your awesome AI projects and am interested in scheduling an interview for our Artificial Intelligence internship starting this fall!",
+      "createdAt": "2026-06-07T15:49:27.036Z"
+    }
+  ]
+}
